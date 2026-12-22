@@ -8,14 +8,14 @@ Jeu Roblox de combats automatiques entre brutes, vus de côté. Le joueur invoqu
 
 ## 1. Installer le PC portable
 
-Le projet est à deux endroits : **le jeu est sur le cloud Roblox**, et **ce dossier (scripts et document) est sur GitHub**, dans le dépôt privé `Teggar/LaBrute`.
+Le projet est à deux endroits : **le jeu est sur le cloud Roblox**, et **ce dossier (scripts et document) est sur GitHub**, dans le dépôt public `Teggar/LaBrute`.
 
 1. **Avant de partir, sur le PC fixe** : ouvre « LaBrute » dans Studio, vérifie que la dernière version y est (étape 3), enregistre sur Roblox, puis ferme Studio.
 2. **Sur le portable** : ouvre « LaBrute » dans Studio (place `137887534298932`).
 3. **Vérifie la version** : ouvre `ServerScriptService > ArenaCombat` et cherche `FAUSSE FIN` avec Ctrl+F.
    - Trouvé : tu as la version du 21 décembre.
    - Pas trouvé : la dernière sauvegarde manque. Recolle les fichiers `.lua` dans les scripts du tableau ci-dessous.
-4. **Récupère ce dossier** : installe [Git](https://git-scm.com), puis lance la commande ci-dessous. Connecte-toi au compte GitHub `Teggar` quand on te le demande.
+4. **Récupère ce dossier** : installe [Git](https://git-scm.com), puis lance la commande ci-dessous. Le dépôt est public : aucun compte n'est nécessaire pour le récupérer. Pour envoyer des changements (`git push`), il faut le compte `Teggar` ou un compte invité comme collaborateur.
 
 ```powershell
 git clone https://github.com/Teggar/LaBrute.git
