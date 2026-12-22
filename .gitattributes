@@ -1,0 +1,4 @@
+# fins de ligne identiques sur tous les PC (et dans Studio)
+* text=auto eol=lf
+*.jpg binary
+*.mp4 binary
